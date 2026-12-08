@@ -1,0 +1,634 @@
+@charset "UTF-8";
+/* CSS Document */
+
+/* リセット・全体設定 */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+  z-index: -10;
+}
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+section{
+margin-bottom: 100px;
+}
+
+#shopzyouhou{
+margin-top: 100px;
+}
+
+body {
+  font-family: sans-serif;
+  color: #42210b;
+}
+
+.logo img{
+width: 80%;
+padding-bottom: 5px;
+}
+
+h3{
+padding-bottom: 20px;
+text-align: center;
+font-size: 13px;
+}
+
+/* ヘッダー */
+.header-top {
+/*background-image: url("images/repeat.png");*/
+color: #fff;
+background-color: #0e286f;
+}
+
+.top-flex {
+  display: flex;
+  align-items: center;
+}
+
+.kennsakuran{
+margin-left: auto;
+padding: 10px;
+}
+
+/* ナビゲーション */
+.glo-nav {
+  background-color: #fff;
+}
+
+.nav-flex {
+  list-style: none;
+  display: flex;
+}
+
+.glo-nav a {
+  display: block;
+  color: #0e286f;
+  text-decoration: none;
+  padding: 10px 20px 10px 0;
+}
+
+.kennsakuran {
+  width: auto; /* 自動的に内容に合わせる */
+  display: flex;
+  align-items: center;  /* フレックスボックスで垂直中央揃え */
+  padding-right: 20px;
+}
+
+input::placeholder {
+  color: #fff; /* プレースホルダーの文字色を白に変更 */
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.3em 5.5em 0.3em 0.3em;  /* 右側の余白を調整 */
+  border: none;
+  border-bottom: 1px solid #fff;
+  background: transparent;
+  transition: 0.3s;
+}
+
+input[type='text']:focus {
+  border-bottom: 1px solid #d2ab13;
+  outline: none;
+}
+
+input {
+  color: #fff;
+}
+
+.search-icon {
+  content: url("images/mushimegane.svg");
+  margin-left: -23px;  /* アイコンを入力フィールドの右側に位置調整 */
+  pointer-events: none;
+  width: 20px;  /* アイコンの幅を指定 */
+  height: 20px;
+}
+
+/* メインビジュアル */
+.fv-slider img{
+max-height: 660px;
+margin: 0 auto;
+}
+
+/* ピックアップ・トップ */
+.pick-up-top,.TC-top{
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 20px 0 10px 0;
+}
+
+.pick-up-top h2, .TC-top h2 {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.pick-up-top::after, .TC-top::after {
+  content: "";
+  flex-grow: 1;
+  height: 1px;
+  background-color: #42210b;
+  margin-left: 10px;
+}
+
+.gr-flex {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.grid-item {
+  width: 30%;
+}
+
+.TC,.PU{
+max-width: 600px;
+margin: 0 auto;
+margin-bottom: 80px;
+}
+
+.TC{
+
+}
+
+.TC h3,.PU h3{
+padding-top: 5px;
+font-size: 12px;
+
+}
+
+/* テイストコレクション */
+
+
+/* フッター */
+footer {
+  color: #fff;
+  background-color: #0e286f;
+/*  background-image: url("images/repeat.png");*/
+  font-size: 10px;
+}
+
+.footer-contents {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.footer-flex-CL {
+  width: 48%; /* コレクション部分の幅 */
+}
+
+.footer-flex-online-other {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.footer-flex-shop,
+.footer-flex-OS,
+.footer-flex-Other {
+  width: 30%; /* 各セクションの幅を均等に */
+}
+
+.footer-flex-shop {
+  display: flex;
+  flex-direction: column; /* 縦並びに設定 */
+}
+
+.footer-contents ul {
+  padding-left: 0;
+  list-style: none;
+  gap: 35;
+}
+
+.footer-contents p {
+  border-bottom: 1px solid #edcb1f;
+  margin-bottom: 1em;
+}
+
+.CL {
+  column-count: 4; /* 4列に変更 */
+  column-gap: 20px; /* カラム間の隙間 */
+  padding-left: 0;
+}
+
+.footer-flex ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.footer-contents ul li{
+margin-bottom: 1em;
+}
+
+.footer-CL{
+margin-bottom: 5%;
+}
+
+.footer-logo {
+  width: 10%;
+  margin: 0 auto;
+}
+
+.copy-Rights {
+  text-align: center;
+  padding: 20px 0;
+}
+
+
+/* フッター */
+
+
+.MORE {
+  color: #fff;
+  display: flex; /* 横並びにする */
+  align-items: center; /* 縦方向の中央揃え */
+  justify-content: center; /* 水平方向の中央揃え */
+  background-color: #0e286f;
+  text-align: center;
+  width: 140px;
+  margin: 40px auto 0;
+  padding: 10px 20px;
+  position: relative;
+}
+
+.triangle {
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 8px solid #fff; /* ← ここを変更！ */
+  margin-left: 10px; /* テキストとの間に余白をつける */
+  display: inline-block;
+  }
+
+/* YouTube セクション */
+.youtube {
+  position: relative;
+  border: 1px solid #42210b;
+  padding: 1em 0.5em 0.5em 0.5em;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.youtube-txt {
+  position: absolute;
+  top: 0;
+  left: -20px;
+  font-size: 1em;
+  padding: 0 7px 0 7px;
+  transform: translateY(-50%) translateX(1em);
+  background-color: white;
+}
+
+.YT-gaiyou{
+margin-left: 10px;
+}
+
+.flex-imgYT{
+width: 510px;
+height: 265px;
+}
+
+.YT-gaiyou h3{
+font-size: 16px;
+border-top: 1px solid #42210b;
+border-bottom: 1px solid #42210b;
+text-align: left;
+padding-bottom: 0;
+
+}
+
+.flex-YT {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.YT-imgtotxt{
+margin: 20px 0;
+}
+
+.YT-gaiyou p {
+margin-top: 30px;
+font-size: 13px;
+}
+
+.YT-gaiyou ul{
+padding-left: 1em;
+}
+
+.YT-gaiyou li{
+font-size: 13px;
+}
+
+#youtube .MORE{
+position: absolute;
+left: 50%;
+bottom: -22px;
+transform: translate(-50%,0)
+}
+
+/* ショップ情報 */
+#shopzyouhou {
+  background-color: #0e266f;
+/*  background-image: url("images/repeat.png");*/
+}
+
+#shopzyouhou h2 {
+  display: inline;
+  border-bottom: 1px solid #d2ab13;
+}
+
+.shopzyouhou-flex {
+  display: flex;
+}
+
+.shopimg-flex {
+  width: 500px;
+}
+
+.shoptxt-flex {
+  color: #fff;
+  text-align: center;
+  margin: auto 46px;
+}
+
+#shopzyouhou p {
+  display: block;
+  margin-top: 30px;
+  padding: 20px 30px;
+  color: #0e286f;
+  background-color: #fff;
+}
+
+.order-card{
+width: 510px;
+}
+
+.app-card{
+width: 510px;
+margin-left: 30px;
+}
+
+.order-app-flex{
+display: flex;
+justify-content: space-between;
+}
+
+.fv-slider, .slick-slider {
+  position: relative;
+}
+
+/* slick-dotsのボタンのデフォルトリセット */
+.slick-dots li button {
+  all: unset;
+  width: 15px;
+  height: 15px;
+  background: transparent;
+  border: none;
+  margin: 0 5px;
+  padding: 0;
+  position: relative;
+}
+
+.slick-dots li{
+margin: 0 10px;
+}
+
+/* ドットの基本スタイル */
+.slick-dots li button:before {
+  content: '';
+  display: block;
+  width: 15px !important;
+  height: 15px !important;
+  background-color: #bbb;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(45deg); /* ひし形＆中央配置 */
+  border-radius: 0;
+  border: 2px solid #bbb;  /* 初期のボーダーの太さ */
+  box-sizing: border-box;
+  transition: border-color 0.6s ease, background-color 0.6s ease; /* 色の変更にアニメーション */
+}
+
+/* アクティブなdot */
+.slick-dots li.slick-active button:before {
+  background-color: #ffffff;  /* アクティブ時に背景色を変更 */
+  border-color: #bbb;  /* アクティブ時のボーダーの色を変更 */
+}
+
+/* サイズが変わらないように固定 */
+.slick-dots li.slick-active {
+  transform: scale(1) !important;
+}
+
+.sp_br {
+  display: none;
+  }
+
+
+@media(max-width: 767px){
+
+.grid-item {
+    width: 45%;
+  }
+
+.gift{
+margin: 0 auto;
+}
+
+.youtube{
+margin: 0 10px;
+}
+
+.youtube-br{
+display: none;
+}
+
+.flex-YT{
+display: block;
+}
+
+.flex-imgYT{
+width:  100%;
+height: 30%;
+margin-bottom: 25px;
+}
+
+.shop-flex{
+display: block;
+position: relative;
+}
+
+.YT-gaiyou{
+margin-left: 0;
+}
+
+#shopzyouhou p{
+margin-top: 5%;
+}
+
+.sp_br {
+display: block;
+}
+
+#shopzyouhou .container{
+width: 100%;
+}
+
+.shopimg-flex img{
+max-width: 100%;
+}
+
+.shoptxt-flex{
+margin: auto 20px;
+}
+
+#shopzyouhou p{
+/*position: absolute;*/
+
+}
+
+}
+
+/* ハンバーガーボタン */
+.ham_btn{
+/*リセット*/
+border: none;
+outline: none;
+/*ボタン*/
+display: none;/*PCで非表示*/
+width: 50px;
+height: 48px;
+background-color: #0e286f;
+cursor: pointer;
+/*配置位置*/
+position: fixed;
+top: 0;
+right: 0;
+z-index: 9999;
+transition: 200ms;
+}
+
+@media (max-width:767px){
+
+.ham_btn{
+display: block;/*SPで表示*/
+}
+
+}
+
+/*三本線*/
+.ham_btn span,
+.ham_btn::before,
+.ham_btn::after{
+content: "";
+width: 30px;
+height: 2px;
+background-color: #fff;
+position: absolute;
+left: 10px;
+transform: translateY(-50%);
+transition: 200ms;
+}
+.ham_btn::before{
+top: 30%;
+}
+.ham_btn span{
+top: 50%;
+}
+.ham_btn::after{
+top: 70%;
+}
+
+
+/*ナビゲーション展開時*/
+.ham_btn.is_open{
+background-color: #f44;
+}
+.ham_btn.is_open span{
+opacity: 0;
+z-index: 3
+}
+.ham_btn.is_open::before{
+top: 50%;
+transform:rotate(45deg);
+background-color: #fff;
+z-index: 3
+}
+.ham_btn.is_open::after{
+top: 50%;
+transform:rotate(-45deg);
+background-color: #fff;
+z-index: 3
+}
+
+@media (max-width:767px){
+
+	.g_nav{
+	display: block;
+	width: 100%;
+	height: 100vh;
+	background-color: rgba(14,40,111,0.90);
+/*固定配置*/
+	position: fixed;
+	top: 0;
+	left: 100%;/*右側に追い出した状態*/
+	transition: left 200ms;
+	}
+	.g_nav.is_open{
+	left: 0;
+    z-index: 3;
+	}
+    
+    .glo-nav a{
+    color: #fff;
+    border-bottom: 1px dotted #fff;
+    }
+    
+    .nav-flex{
+    display: block;
+    text-align: center;
+    }
+    
+    .glo-nav a{
+    padding:50px 20px 50px 0;
+    font-size: 30px;
+    }
+    
+    .bag-img{
+    margin-right: 30px;
+    }
+    
+    #order-app .container{
+  width: 100%;
+    }
+    
+    .app-card{
+    margin-left: 0;
+    }
+}

@@ -1,0 +1,204 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHOCO PORT公式サイト|TOP</title>
+<link href="slick/slick.css" rel="stylesheet">
+<link href="slick/slick-theme.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+<script>
+alert( "練習用に制作された架空のサイトです\n\nグラフィックセンター新潟" );
+</script>
+</head>
+
+<body>
+<header>
+  <div class="header-top">
+    <div class="container">
+      <div class="top-flex">
+        <div class="logo" id="Top">
+          <h1><a href="index.html"><img src="images/logo.svg" alt="チョコポルトロゴ"></a></h1>
+        </div>
+        <div class="kennsakuran">
+          <form>
+            <input type="text" placeholder="商品を検索">
+          </form>
+          <div class="search-icon"></div> <!-- アイコン用のdiv -->
+        </div>
+        <div class="bag-img">
+          <img src="images/shopping-bag.svg" alt="カゴ" width="20">
+        </div>
+      </div>
+    </div>
+  </div>
+  
+<nav>
+<div class="container">
+<div class="glo-nav g_nav">
+<small>
+<ul class="nav-flex">
+<li><a href="#">近くのお店</a></li>
+<li><a href="#">商品一覧</a></li>
+<li><a href="#">オンラインショップ</a></li>
+<li><a href="#">カスタムポルト</a></li>
+</ul>
+</small>
+</div>
+</div>
+</nav>
+
+
+
+</header>
+
+
+<main>
+
+<section id="shopzyouhou">
+<div class="container">
+<div class="shopzyouhou-flex">
+<div class="shopimg-flex"> <img src="images/CP-shop.png" alt="店内イメージ画像"> </div>
+<div class="shoptxt-flex">
+<h2>SHOP</h2>
+<div class="shop-flex">
+<p class="shop-sarth-card">販売店舗検索</p>
+<p class="online-shop-card">オンライン<br class="sp_br">ショップ</p>
+</div>
+</div>
+</div>
+</div>
+</section> 
+
+<section id="order-app">
+<div class="container">
+
+<div class="order-app-flex">
+<div class="order-card">
+<img src="images/grid/anderBNR1.png" alt="">
+</div>
+<!--
+ネットオーダー  
+人気商品もネットから注文して購入
+注文から決済まで全てスマホで完結！ 
+-->
+
+<div class="app-card">
+<img src="images/grid/anderBNR2.png" alt="">
+</div>
+<!--
+チョコポルトフレーバーパスポートアプリ 
+会員証とフレーバーパスポートが一つに
+お得な最新情報も簡単にチェック！ 
+-->
+</div>
+</div>
+</section>
+
+</main>
+<footer>
+
+<div class="container">
+  <div class="footer-contents">
+      <div class="footer-CL">
+        <p class="CL">Collection</p>
+        <ul class="CL">
+          <li>TOP</li>
+          <li>FLAVOR PORTS</li>
+          <li>今月の新作</li>
+          <li>CHOCO PORT Cafe</li>
+          <li>限定フレーバー</li>
+          <li>GIFT</li>
+          <li>チョコポルトの食べ方</li>
+          <li>チョコポルトの歴史</li>
+        </ul>
+    </div>
+    
+
+      
+    <div class="footer-flex-online-other">
+      <div class="footer-flex-shop">
+        <p>店舗情報</p>
+        <ul>
+          <li>近くのお店を検索</li>
+          <li>採用情報</li>
+          <li>キャンペーン</li>
+        </ul>
+      </div>
+      <div class="footer-flex-OS">
+        <p>Online service</p>
+        <ul>
+          <li>カスタムポルト</li>
+          <li>サブスクリプション</li>
+          <li>モバイルオーダー</li>
+          <li>会員証&amp;パスポートアプリ</li>
+          <li>公式Youtube</li>
+        </ul>
+      </div>
+      <div class="footer-flex-Other">
+        <p>Other</p>
+        <ul>
+          <li>特定商取引法に基づく表記</li>
+          <li>個人情報の取り扱いについて</li>
+          <li>Q&amp;A</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+<div class="footer-logo">
+<img src="images/logo2.svg" alt="フッターロゴ">
+</div>
+    
+<p class="copy-Rights"><small>&copy;CHOCO PORT All Rights Reserved</small></p>
+    
+ </footer>
+ 
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="slick/slick.min.js"></script>
+<script>
+$(document).ready(function(){
+  var $slider = $('.fv-slider');
+  $slider.slick({
+    arrows: false,
+    pauseOnHover: false,
+    dots: true,
+    autoplay: true,
+    autoplaySpeed: 4000,
+    fade: true,  // フェードイン・フェードアウトに変更
+    speed: 1000,  // フェードの速度（ミリ秒）
+    customPaging: function(slider, i) {
+      return '<button class="custom-dot"></button>';
+    },
+    pauseOnDotsClick: false // ドットクリック時にオートプレイを停止しない
+  });
+  
+  $slider.on('afterChange', function(event, slick, currentSlide){
+    if (!slick.options.autoplay) {
+      slick.slickPlay();
+    }
+  });
+
+  $('.slick-dots button').on('click', function(){
+    var slick = $slider.slick('getSlick');
+    if (!slick.options.autoplay) {
+      slick.slickPlay();
+    }
+  });
+});
+
+$(function(){
+  $('.ham_btn').on('click',function(){
+    $('.ham_btn,.g_nav').toggleClass('is_open');
+  });
+	$('.g_nav a').on('click',function(){
+		$('.ham_btn,.g_nav').removeClass('is_open');
+        //安全策、ナビゲーションが開きっぱなしにするのを防止
+	});
+});
+</script>
+ 
+</body>
+</html>
